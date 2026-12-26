@@ -12,6 +12,11 @@ Em equipas de suporte, a resposta correta existe mas costuma estar dispersa em d
 ## Como executar
 ```bash
 python src/busca_runbooks.py
+## Como executar
+```bash
+python src/busca_runbooks.py
+```
+
 ## Próximos passos
 - Transformar a busca numa API web com FastAPI.
 - Criar testes automáticos para validar resultados e fontes.
